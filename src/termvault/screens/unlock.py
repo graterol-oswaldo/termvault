@@ -20,21 +20,21 @@ class UnlockScreen(Screen[None]):
     #unlock-container {
         width: 60;
         height: auto;
-        background: $surface;
-        border: thick $primary;
+        background: #1E1E2E;
+        border: thick #7C3AED;
         padding: 2 4;
     }
 
     #logo {
         text-align: center;
-        color: $primary;
+        color: #7C3AED;
         text-style: bold;
         margin-bottom: 1;
     }
 
     #subtitle {
         text-align: center;
-        color: $text-muted;
+        color: #6C7086;
         margin-bottom: 2;
     }
 
@@ -43,7 +43,7 @@ class UnlockScreen(Screen[None]):
     }
 
     #error-message {
-        color: $danger;
+        color: #EF4444;
         text-align: center;
         height: 1;
         margin-bottom: 1;

@@ -32,12 +32,12 @@ class DashboardScreen(Screen[Any]):
 
     #vaults-panel {
         width: 1fr;
-        border-right: solid $border;
+        border-right: solid #3B3B52;
     }
 
     #registers-panel {
         width: 2fr;
-        border-right: solid $border;
+        border-right: solid #3B3B52;
     }
 
     #detail-panel {
@@ -45,8 +45,8 @@ class DashboardScreen(Screen[Any]):
     }
 
     .panel-title {
-        background: $surface-alt;
-        color: $primary;
+        background: #2A2A3E;
+        color: #7C3AED;
         text-style: bold;
         padding: 0 1;
     }

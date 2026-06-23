@@ -15,22 +15,6 @@ class TermVaultApp(App[None]):
 
     CSS_PATH = "styles/app.tcss"
 
-    # Define CSS variables inline to ensure they're available to all screens
-    CSS = """
-    /* CSS Variables */
-    $primary: #7C3AED;
-    $secondary: #06B6D4;
-    $success: #22C55E;
-    $warning: #F59E0B;
-    $danger: #EF4444;
-    $surface: #1E1E2E;
-    $surface-alt: #2A2A3E;
-    $border: #3B3B52;
-    $text: #CDD6F4;
-    $text-muted: #6C7086;
-    $secret-mask: #F59E0B;
-    """
-
     TITLE = "Term Vault"
 
     def __init__(self, vault_path: Path | None = None) -> None:

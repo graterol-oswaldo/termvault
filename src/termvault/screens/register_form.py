@@ -23,20 +23,20 @@ class RegisterFormScreen(ModalScreen[Register | None]):
     #register-form-dialog {
         width: 70;
         height: auto;
-        background: $surface;
-        border: thick $primary;
+        background: #1E1E2E;
+        border: thick #7C3AED;
         padding: 1 2;
     }
 
     #register-form-dialog .form-title {
         text-align: center;
-        color: $primary;
+        color: #7C3AED;
         text-style: bold;
         margin-bottom: 1;
     }
 
     #register-form-dialog .field-label {
-        color: $text-muted;
+        color: #6C7086;
         margin-top: 1;
     }
 
@@ -45,7 +45,7 @@ class RegisterFormScreen(ModalScreen[Register | None]):
     }
 
     #register-form-dialog .error-message {
-        color: $danger;
+        color: #EF4444;
         text-align: center;
         height: auto;
         margin: 1 0;

@@ -22,30 +22,30 @@ class RegisterList(Widget):
     }
 
     RegisterList .register-item:hover {
-        background: $surface-alt;
+        background: #2A2A3E;
     }
 
     RegisterList ListView > ListItem.--highlight {
-        background: $primary 30%;
+        background: #7C3AED 30%;
     }
 
     RegisterList .register-name {
         text-style: bold;
-        color: $text;
+        color: #CDD6F4;
     }
 
     RegisterList .register-tags {
-        color: $secondary;
+        color: #06B6D4;
     }
 
     RegisterList .register-desc {
-        color: $text-muted;
+        color: #6C7086;
         text-style: italic;
     }
 
     RegisterList .empty-state {
         text-align: center;
-        color: $text-muted;
+        color: #6C7086;
         padding: 2;
     }
     """

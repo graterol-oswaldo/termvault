@@ -22,26 +22,26 @@ class VaultList(Widget):
     }
 
     VaultList .vault-item:hover {
-        background: $surface-alt;
+        background: #2A2A3E;
     }
 
     VaultList ListView > ListItem.--highlight {
-        background: $primary 30%;
+        background: #7C3AED 30%;
     }
 
     VaultList .vault-name {
         text-style: bold;
-        color: $text;
+        color: #CDD6F4;
     }
 
     VaultList .vault-desc {
-        color: $text-muted;
+        color: #6C7086;
         text-style: italic;
     }
 
     VaultList .empty-state {
         text-align: center;
-        color: $text-muted;
+        color: #6C7086;
         padding: 2;
     }
     """

@@ -32,28 +32,28 @@ class RegisterDetail(Widget):
     }
 
     RegisterDetail .field-label {
-        color: $text-muted;
+        color: #6C7086;
         text-style: bold;
         margin-top: 1;
     }
 
     RegisterDetail .field-value {
-        color: $text;
+        color: #CDD6F4;
         margin-bottom: 1;
     }
 
     RegisterDetail .value-masked {
-        color: $secret-mask;
+        color: #F59E0B;
         text-style: bold;
     }
 
     RegisterDetail .value-revealed {
-        color: $danger;
+        color: #EF4444;
         text-style: bold;
     }
 
     RegisterDetail .tag-pill {
-        color: $secondary;
+        color: #06B6D4;
         text-style: bold;
     }
 
@@ -67,7 +67,7 @@ class RegisterDetail(Widget):
 
     RegisterDetail .empty-state {
         text-align: center;
-        color: $text-muted;
+        color: #6C7086;
         padding: 4 2;
     }
     """
