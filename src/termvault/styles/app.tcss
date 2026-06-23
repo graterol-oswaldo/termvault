@@ -1,0 +1,112 @@
+/* Term Vault - Textual CSS Stylesheet */
+
+/* ============= Variables ============= */
+
+$primary: #7C3AED;          /* violet - brand accent */
+$secondary: #06B6D4;        /* cyan - secondary highlights */
+$success: #22C55E;          /* green - confirmations */
+$warning: #F59E0B;          /* amber - caution */
+$danger: #EF4444;           /* red - destructive actions */
+$surface: #1E1E2E;          /* dark blue-grey - panel background */
+$surface-alt: #2A2A3E;      /* slightly lighter - alternate rows */
+$border: #3B3B52;           /* subtle borders */
+$text: #CDD6F4;             /* off-white - primary text */
+$text-muted: #6C7086;       /* muted - secondary info */
+$secret-mask: #F59E0B;      /* amber - the •••• mask colour */
+
+
+/* ============= Global Styles ============= */
+
+Screen {
+    background: $surface;
+    color: $text;
+}
+
+
+/* ============= Header & Footer ============= */
+
+Header {
+    background: $surface-alt;
+    color: $primary;
+}
+
+Footer {
+    background: $surface-alt;
+}
+
+Footer > .footer--key {
+    background: $primary;
+}
+
+
+/* ============= Buttons ============= */
+
+Button {
+    background: $surface-alt;
+    color: $text;
+    border: solid $border;
+}
+
+Button:hover {
+    background: $primary 30%;
+    border: solid $primary;
+}
+
+Button:focus {
+    border: solid $primary;
+}
+
+Button.-primary {
+    background: $primary;
+    color: white;
+    border: solid $primary;
+}
+
+Button.-primary:hover {
+    background: $primary 80%;
+}
+
+
+/* ============= Inputs ============= */
+
+Input {
+    background: $surface-alt;
+    border: solid $border;
+}
+
+Input:focus {
+    border: solid $primary;
+}
+
+Input > .input--placeholder {
+    color: $text-muted;
+}
+
+
+/* ============= Labels ============= */
+
+Label {
+    color: $text;
+}
+
+
+/* ============= Containers ============= */
+
+Container {
+    background: transparent;
+}
+
+
+/* ============= Scrollbars ============= */
+
+::-webkit-scrollbar {
+    width: 1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: $border;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: $primary;
+}
