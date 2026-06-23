@@ -6,8 +6,6 @@ Provides the `termv` command with subcommands for:
 - Version info
 """
 
-import sys
-from pathlib import Path
 
 import typer
 from rich.console import Console
@@ -32,13 +30,13 @@ def callback(
     ),
 ) -> None:
     """Term Vault - A beautiful terminal vault for secrets and passwords.
-    
+
     Run without arguments to launch the TUI.
     """
     if version_flag:
         console.print(f"[bold cyan]Term Vault[/bold cyan] version {__version__}")
         raise typer.Exit()
-    
+
     # If no subcommand was invoked, launch the TUI
     if ctx.invoked_subcommand is None:
         from termvault.app import TermVaultApp

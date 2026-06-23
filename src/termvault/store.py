@@ -17,9 +17,7 @@ Security requirements:
 import json
 import os
 import tempfile
-from datetime import datetime
 from pathlib import Path
-from typing import Any
 
 from termvault.crypto import InvalidPasswordError, ValueCrypto, VaultCrypto
 from termvault.models import Register, Vault
