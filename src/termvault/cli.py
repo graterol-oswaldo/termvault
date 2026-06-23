@@ -6,6 +6,8 @@ Provides the `termv` command with subcommands for:
 - Version info
 """
 
+import sys
+from pathlib import Path
 
 import typer
 from rich.console import Console
@@ -16,24 +18,33 @@ app = typer.Typer(
     name="termv",
     help="A beautiful terminal vault for secrets, passwords, and tokens",
     add_completion=False,
+    invoke_without_command=True,
 )
 
 console = Console()
 
 
-@app.command()
-def main(
-    vault_name: str | None = typer.Argument(None, help="Vault to open on launch")
+@app.callback()
+def callback(
+    ctx: typer.Context,
+    version_flag: bool = typer.Option(
+        None, "--version", "-v", help="Show version and exit", is_eager=True
+    ),
 ) -> None:
-    """Launch the Term Vault TUI.
-
-    If VAULT_NAME is provided, pre-selects that vault in the UI.
+    """Term Vault - A beautiful terminal vault for secrets and passwords.
+    
+    Run without arguments to launch the TUI.
     """
-    # Import here to avoid loading Textual unless actually running the TUI
-    from termvault.app import TermVaultApp
+    if version_flag:
+        console.print(f"[bold cyan]Term Vault[/bold cyan] version {__version__}")
+        raise typer.Exit()
+    
+    # If no subcommand was invoked, launch the TUI
+    if ctx.invoked_subcommand is None:
+        from termvault.app import TermVaultApp
 
-    app_instance = TermVaultApp()
-    app_instance.run()
+        app_instance = TermVaultApp()
+        app_instance.run()
 
 
 @app.command()
@@ -81,7 +92,10 @@ def copy(
 def open_vault(vault: str = typer.Argument(..., help="Vault name to open")) -> None:
     """Launch TUI with a specific vault pre-selected."""
     console.print(f"[cyan]Opening vault '{vault}'...[/cyan]")
-    main(vault_name=vault)
+    from termvault.app import TermVaultApp
+
+    app_instance = TermVaultApp()
+    app_instance.run()
 
 
 if __name__ == "__main__":

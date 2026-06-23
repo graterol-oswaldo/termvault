@@ -95,18 +95,3 @@ Label {
 Container {
     background: transparent;
 }
-
-
-/* ============= Scrollbars ============= */
-
-::-webkit-scrollbar {
-    width: 1;
-}
-
-::-webkit-scrollbar-thumb {
-    background: $border;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: $primary;
-}
