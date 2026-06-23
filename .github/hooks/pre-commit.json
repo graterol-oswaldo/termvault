@@ -1,0 +1,13 @@
+{
+  "name": "pre-commit",
+  "description": "Security-focused pre-commit validation for Term Vault. Scans for hardcoded secrets, validates crypto module integrity, runs type checking and security tests.",
+  "event": "PreToolUse",
+  "tool": "run_in_terminal",
+  "filter": {
+    "command": "git commit.*"
+  },
+  "shell": "bash",
+  "command": ".github/hooks/scripts/pre-commit-check.sh",
+  "approval": "onFailure",
+  "message": "⚠️  Pre-commit security checks failed. Review the output above and fix issues before committing."
+}
